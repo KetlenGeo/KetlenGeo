@@ -1,26 +1,32 @@
 # Engenharia de Dados | KetlenGeo
 
-Engenheira de dados com foco em desenvolvimento de pipelines, processamento distribuído e transformação de requisitos de negócio em soluções de dados.
+Engenheira de dados com foco em pipelines, processamento distribuído e transformação de requisitos de negócio em soluções de dados confiáveis.
 
-## Áreas de atuação
-
-- Ingestão, transformação e integração de dados.
-- Processamento incremental e modelagem analítica.
-- Qualidade, auditoria e confiabilidade de pipelines.
-- Desenvolvimento de componentes reutilizáveis e documentação técnica.
-- Tradução de necessidades de negócio em soluções de dados.
-
-## Tecnologias
+## Competências
 
 Python · SQL · PySpark · AWS · Git · Pandas · Power BI
 
-## Portfólio
+Ingestão incremental, modelagem dimensional, transformação, qualidade, otimização, auditoria e observabilidade.
 
-| Projeto | Objetivo |
+## Portfólio de engenharia de dados
+
+| Projeto | Competências demonstradas |
 | --- | --- |
-| [Synthetic Data Generator](https://github.com/KetlenGeo/synthetic-data-generator) | Geração reproduzível de dados sintéticos, modelagem dimensional e integridade referencial. |
-| [Data Ingestion Framework](https://github.com/KetlenGeo/data-ingestion-framework) | Estratégias de carga, controle incremental, auditoria e benchmarks locais. |
-| [PySpark Transformation Framework](https://github.com/KetlenGeo/pyspark-transformation-framework) | Deduplicação determinística, SCD 1 e 2, evolução de schema e comparação de desempenho. |
+| [Synthetic Data Generator](https://github.com/KetlenGeo/synthetic-data-generator) | Modelagem dimensional, geração reproduzível e integridade referencial. |
+| [Data Ingestion Framework](https://github.com/KetlenGeo/data-ingestion-framework) | Watermark, idempotência, staging, estratégias de carga e recuperação transacional. |
+| [PySpark Transformation Framework](https://github.com/KetlenGeo/pyspark-transformation-framework) | Deduplicação determinística, SCD 1 e 2, evolução de schema e eventos atrasados. |
+| [Data Quality Framework](https://github.com/KetlenGeo/data-quality-framework) | Regras declarativas, integridade referencial, quarentena e criticidade. |
+| [Data Pipeline Observability](https://github.com/KetlenGeo/data-pipeline-observability) | Auditoria persistente, métricas, SLA, classificação de falhas e logs estruturados. |
 
-Os projetos deste perfil são demonstrações técnicas independentes, com dados fictícios ou públicos, sem informações corporativas ou de clientes.
+## Resultados técnicos
 
+| Cenário sintético | Resultado observado |
+| --- | --- |
+| Qualidade: 1 milhão de registros, oito regras | 72,6% de redução do tempo mediano com agregação consolidada em relação às contagens separadas. |
+| Transformação: 1.099.990 eventos integrados | 32,0% de redução do tempo mediano com row_number frente a max_by; 300 mil versões históricas reconstruídas. |
+| Ingestão: 1 milhão de entradas | 54,5 a 65 mil entradas/s, conforme a estratégia de escrita SQLite. |
+| Observabilidade: 1 milhão de registros | 91 ms adicionais na mediana (4,28%) com instrumentação por lote. |
+
+Os resultados são medições locais verificadas no GitHub Actions, em cenários e condições distintos. Cada repositório apresenta metodologia, testes e amostras originais dos benchmarks aplicáveis.
+
+Os projetos são implementações independentes e complementares, não um pipeline integrado já validado de ponta a ponta. Utilizam dados fictícios ou públicos, sem informações corporativas ou de clientes.
