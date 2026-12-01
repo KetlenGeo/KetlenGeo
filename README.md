@@ -18,7 +18,6 @@ Ingestão incremental, modelagem dimensional, transformação, qualidade, otimiz
 | [Data Quality Framework](https://github.com/KetlenGeo/data-quality-framework) | Regras declarativas, integridade referencial, quarentena e criticidade. |
 | [Data Pipeline Observability](https://github.com/KetlenGeo/data-pipeline-observability) | Auditoria persistente, métricas, SLA, classificação de falhas e logs estruturados. |
 | [End-to-End Data Pipeline](https://github.com/KetlenGeo/end-to-end-data-pipeline) | Integração dos cinco componentes, arquitetura Medallion, publicação por snapshots e testes ponta a ponta. |
-| [AWS Data Architecture Portfolio](https://github.com/KetlenGeo/aws-data-architecture-portfolio) | Estudos de arquitetura AWS, decisões técnicas, governança, alternativas e FinOps. |
 | [Data Platform Architecture & Strategy](https://github.com/KetlenGeo/data-platform-architecture-and-strategy) | Arquiteturas completas, trade-offs, escalabilidade, FinOps, modelagem e viabilidade operacional. |
 
 ## Resultados técnicos
