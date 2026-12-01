@@ -18,6 +18,7 @@ Ingestão incremental, modelagem dimensional, transformação, qualidade, otimiz
 | [Data Quality Framework](https://github.com/KetlenGeo/data-quality-framework) | Regras declarativas, integridade referencial, quarentena e criticidade. |
 | [Data Pipeline Observability](https://github.com/KetlenGeo/data-pipeline-observability) | Auditoria persistente, métricas, SLA, classificação de falhas e logs estruturados. |
 | [End-to-End Data Pipeline](https://github.com/KetlenGeo/end-to-end-data-pipeline) | Integração dos cinco componentes, arquitetura Medallion, publicação por snapshots e testes ponta a ponta. |
+| [AWS Data Architecture Portfolio](https://github.com/KetlenGeo/aws-data-architecture-portfolio) | Estudos de arquitetura AWS, decisões técnicas, governança, alternativas e FinOps. |
 
 ## Resultados técnicos
 
@@ -29,6 +30,6 @@ Ingestão incremental, modelagem dimensional, transformação, qualidade, otimiz
 | Observabilidade: 1 milhão de registros | 91 ms adicionais na mediana (4,28%) com instrumentação por lote. |
 | Pipeline integrado: 100 mil entidades | Carga inicial em 2,980 s e incremental em 2,429 s, com persistência local. |
 
-Os resultados são medições locais verificadas no GitHub Actions, em cenários e condições distintos. Cada repositório apresenta metodologia, testes e amostras originais dos benchmarks aplicáveis.
+Os resultados são medições locais verificadas no GitHub Actions, em cenários e condições distintos. Os projetos executáveis apresentam metodologia, testes e amostras originais dos benchmarks aplicáveis; os estudos AWS são documentais.
 
 Os cinco componentes independentes também são integrados no projeto End-to-End Data Pipeline, validado em ambiente local. Utilizam dados fictícios ou públicos, sem informações corporativas ou de clientes.
